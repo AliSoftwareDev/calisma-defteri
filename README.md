@@ -1,16 +1,47 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+<img width="1918" height="1049" alt="work-journal - Google Chrome 2026-12-23 at 2 56 01 PM" src="https://github.com/user-attachments/assets/7ed26ae3-1705-4a23-95d1-9df112d0c163" />
 
-Currently, two official plugins are available:
+Çalışma Defteri
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Sanat tarihi derslerinde görülen eserleri kaydetmek için hazırlanmış bir React uygulaması. Her eserin adını, sanatçısını, resmini ve ders notunu tek bir yerde tutar.
 
-## React Compiler
+Neden yaptım?
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Sanat tarihi mezunuyum ve yazılım öğreniyorum. Bu projede iki alanı bir araya getirdim: derste görülen bir eseri, notuyla ve resmiyle birlikte hızlıca kaydedip sonra kolayca bulabilmek.
 
-## Expanding the Oxlint configuration
+Özellikler
+Eser ekleme, düzenleme ve silme
+Eser adına veya sanatçıya göre arama
+Her esere resim bağlantısı ve not ekleme
+Kayıtları tarayıcıda saklama (sayfa yenilense de silinmez)
+Telefon ve bilgisayar ekranına uyumlu kart düzeni
+Kullanılan teknolojiler
+React
+Vite
+Bootstrap
+localStorage
+Kurulum
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Bilgisayarında Node.js kurulu olmalı.
+
+bash
+git clone https://github.com/AliSoftwareDev/calisma-defteri.git
+cd calisma-defteri
+npm install
+npm run dev
+
+Terminalde çıkan adresi tarayıcıda aç.
+
+Bu projede öğrendiklerim
+Ortak veriyi üst component'te tutmak, alt component'lere props ile göndermek
+map, filter ve find ile listeleme, silme, düzenleme ve arama yapmak
+Aynı formu hem ekleme hem düzenleme için kullanmak
+useEffect ile veriyi localStorage'a kaydetmek
+Sırada ne var?
+Bilgisayardan resim yükleme
+Dönemlere göre filtreleme (Rönesans, Barok, Türk-İslam sanatı)
+Verileri bir veritabanında saklama
+Geliştiren
+
+Ali İslam · GitHub
