@@ -1,0 +1,30 @@
+:root {
+    --cream: #f8f3e9;
+    --brown: #4a3426;
+    --gold: #b8893b;
+
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--brown);
+}
+
+h1 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 8px;
+}
+
+.card {
+    border-color: var(--gold);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-top {
+    height: 400px;
+    background-color: #eeeeee;
+    object-fit: contain;
+    padding: 8px;
+}
+
