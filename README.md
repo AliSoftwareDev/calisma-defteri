@@ -42,6 +42,8 @@ Sırada ne var?
 Bilgisayardan resim yükleme
 Dönemlere göre filtreleme (Rönesans, Barok, Türk-İslam sanatı)
 Verileri bir veritabanında saklama
+
+
 Geliştiren
 
 Ali İslam · GitHub
